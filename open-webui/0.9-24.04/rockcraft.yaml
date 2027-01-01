@@ -295,7 +295,7 @@ parts:
     plugin: make
     source: https://github.com/canonical/rocks-security-manifest
     source-type: git
-    source-branch: main
+    source-tag: v0
     after:
       - non-root-user
     override-prime: gen_manifest
